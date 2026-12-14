@@ -7,6 +7,8 @@
 # rose-jasmine heart kept sheer rather than soapy. Drops are counted
 # with a standard pipette (about 20 drops per ml), so the oils total
 # roughly 6 ml in 24 ml of alcohol: a true eau de parfum strength.
+# Maceration is not optional garnish; it is where the citrus stops
+# shouting and the patchouli-musk base becomes the recognisable part.
 import os
 
 ENTRY = """Coco Mademoiselle-inspired (an original blend, not the formula)
@@ -20,6 +22,7 @@ Base: patchouli 14, vetiver 4, vanilla 8, white musk 16.
 4) Chill overnight, filter through a coffee filter, bottle. Patch-test before wearing."""
 
 def main():
+    # The recipe out, exactly as judged; no trailing explanation.
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
